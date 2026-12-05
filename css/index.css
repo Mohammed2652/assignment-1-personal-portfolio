@@ -1,0 +1,195 @@
+/* ! ---------------- Start General Style ---------------- */
+
+body {
+  background-color: #d5e2f2;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+a {
+  text-decoration: none;
+}
+.nav-link a,
+.my-mail-link a {
+  color: white;
+}
+.nav-link,
+.my-mail-link {
+  background-color: #2a5685;
+  display: inline-block;
+  margin-left: 10px;
+  border: 1px solid #496f97;
+  border-radius: 20px;
+  padding: 10px;
+}
+p {
+  text-align: left;
+}
+.all-section {
+  width: 60%;
+  margin: auto;
+  max-width: 1350px;
+}
+.job,
+.copy-right {
+  color: #b6d8f7;
+}
+.job p {
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+}
+.section {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px 30px;
+  margin-top: 20px;
+}
+
+.title-of-section h2 {
+  color: #18487b;
+  text-align: left;
+  border-bottom: 2px solid #dceff5;
+  padding-bottom: 10px;
+}
+.clear {
+  clear: both;
+}
+
+/* ! ---------------- End General Style ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start First Section (header) ---------------- */
+
+.header {
+  background-color: #18487b;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+}
+h1 {
+  color: white;
+}
+.all-nav {
+  padding: 15px;
+}
+
+/* ? ---------------- End First Section (header) ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start Second Section (About Me) ---------------- */
+.all-info-about-me {
+  margin: 20px;
+}
+.image-me img {
+  width: 100px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 16px;
+}
+.paragraph-about-me p {
+  margin-bottom: 10px;
+}
+.link-github {
+  margin: 30px 0px 25px;
+}
+.link-github a {
+  background-color: #0b65ad;
+  color: white;
+  border: 1px solid #0b65ad;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ? ---------------- End Second Section (About Me) ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start Third Section (My Skills) ---------------- */
+
+.skill {
+  min-width: 130px;
+  max-width: 250px;
+  min-height: 100px;
+  max-height: 150px;
+  background-color: #dceff5;
+  width: 16%;
+  margin: 25px;
+  border-radius: 10px;
+  padding: 15px;
+  float: left;
+}
+
+/* ? ---------------- End Third Section (My Skills) ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start Fourth Section (Experience) ---------------- */
+
+.section.experience {
+  padding-bottom: 30px;
+}
+.desc-experience h3 {
+  text-align: left;
+}
+h4 {
+  color: #0d67af;
+  text-align: left;
+}
+.my-exp {
+  background-color: #dceff5;
+  border-radius: 10px;
+  border-left: solid 5px #0b65ad;
+  padding: 1% 2%;
+  margin: 15px 0px;
+}
+.desc-experience,
+.image-experience {
+  display: inline-block;
+}
+.image-experience {
+  background-color: #ffffff;
+  padding: 10px;
+  border: 1px #ffffff solid;
+  border-radius: 10px;
+}
+.desc-experience {
+  padding-left: 15px;
+}
+.image-experience img {
+  width: 95px;
+}
+
+/* ? ---------------- End Fourth Section (Experience) ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start Fifth Section (Contact) ---------------- */
+
+.section.contact {
+  background-color: #18487b;
+  border-radius: 20px;
+  padding: 20px;
+}
+.section.contact .title-of-section h2,
+.paragraph-contact {
+  color: white;
+}
+
+/* ? ---------------- End Fifth Section (Contact) ---------------- */
+
+/* ------------------------------------------------------------------------------- */
+
+/* ? ---------------- Start Sixth Section (footer) ---------------- */
+
+.footer {
+  background-color: #071a35;
+  border-radius: 10px;
+}
+.style-footer p {
+  padding: 3%;
+  text-align: center;
+  color: white;
+}
+
+/* ? ---------------- End Sixth Section (footer) ---------------- */
